@@ -1,0 +1,18 @@
+<html>
+ <body>
+    <h2>JavaScript While Loop</h2>
+      <p id="number"></p>
+      <!--This is code is only applicable for Chrome and Bing -->
+      <script>
+        var text = "";
+        //Starting the number from 0
+        var i = 0;
+        while (i<10){
+            text += "<br>The number is: " +i;
+            i++;
+            //THe value of i will extend upto 9 only
+        }
+        document.getElementById("number").innerHTML=text;
+      </script>
+ </body>
+</html>
